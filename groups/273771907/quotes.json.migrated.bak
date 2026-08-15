@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "session_key": "273771907",
+  "quotes": [
+    {
+      "id": "1761116454091_5845",
+      "qq": "1737213776",
+      "name": "暴躁仓鼠",
+      "text": "我要当你男朋友",
+      "created_by": "652226086",
+      "created_at": 1761116454.091521,
+      "group": "273771907",
+      "kind": "standard",
+      "image_ids": [],
+      "media_ids": [],
+      "segments": [],
+      "forward_nodes": [],
+      "content_fingerprint": ""
+    }
+  ]
+}

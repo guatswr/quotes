@@ -1,0 +1,70 @@
+{
+  "schema_version": 3,
+  "session_key": "1002993387",
+  "quotes": [
+    {
+      "id": "1763483408180_8754",
+      "qq": "2110607368",
+      "name": "YHN-04B-009 (CPU:2.0% RAM:26.4%)",
+      "text": "本会话还没有语录，先用 上传 保存一条吧~",
+      "created_by": "2332911582",
+      "created_at": 1763483408.18089,
+      "group": "1002993387",
+      "kind": "standard",
+      "image_ids": [],
+      "media_ids": [],
+      "segments": [],
+      "forward_nodes": [],
+      "content_fingerprint": ""
+    },
+    {
+      "id": "1763483524699_6919",
+      "qq": "3867908695",
+      "name": "koishi",
+      "text": "[图片]",
+      "created_by": "2332911582",
+      "created_at": 1763483524.6993134,
+      "group": "1002993387",
+      "kind": "standard",
+      "image_ids": [
+        "img_1786118989019_c82f1391"
+      ],
+      "media_ids": [],
+      "segments": [],
+      "forward_nodes": [],
+      "content_fingerprint": ""
+    },
+    {
+      "id": "1763483567040_7609",
+      "qq": "862205393",
+      "name": "koishi666",
+      "text": "[图片]",
+      "created_by": "2332911582",
+      "created_at": 1763483567.0405405,
+      "group": "1002993387",
+      "kind": "standard",
+      "image_ids": [
+        "img_1786118989035_291cb950"
+      ],
+      "media_ids": [],
+      "segments": [],
+      "forward_nodes": [],
+      "content_fingerprint": ""
+    },
+    {
+      "id": "1763483680931_9891",
+      "qq": "862205393",
+      "name": "koishi666",
+      "text": "test",
+      "created_by": "862205393",
+      "created_at": 1763483680.9311192,
+      "group": "1002993387",
+      "kind": "standard",
+      "image_ids": [],
+      "media_ids": [],
+      "segments": [],
+      "forward_nodes": [],
+      "content_fingerprint": ""
+    }
+  ]
+}

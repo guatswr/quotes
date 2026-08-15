@@ -1,0 +1,28 @@
+{
+  "schema_version": 3,
+  "session_key": "1002993387",
+  "images": [
+    {
+      "asset_id": "img_1786118989019_c82f1391",
+      "file_name": "1763483524350_2887.png",
+      "rel_path": "groups/1002993387/images/1763483524350_2887.png",
+      "sha256": "68ece69d348ce12ad99e7bd640f2e06031c0d73b383f1b851d3d3f02f5460da3",
+      "dhash": "ae1f0f17132f0d0e",
+      "width": 512,
+      "height": 384,
+      "ref_count": 1,
+      "created_at": 1763483524.6993134
+    },
+    {
+      "asset_id": "img_1786118989035_291cb950",
+      "file_name": "1763483566607_3109.png",
+      "rel_path": "groups/1002993387/images/1763483566607_3109.png",
+      "sha256": "68ece69d348ce12ad99e7bd640f2e06031c0d73b383f1b851d3d3f02f5460da3",
+      "dhash": "ae1f0f17132f0d0e",
+      "width": 512,
+      "height": 384,
+      "ref_count": 1,
+      "created_at": 1763483567.0405405
+    }
+  ]
+}

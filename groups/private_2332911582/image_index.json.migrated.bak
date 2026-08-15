@@ -1,0 +1,17 @@
+{
+  "schema_version": 3,
+  "session_key": "private_2332911582",
+  "images": [
+    {
+      "asset_id": "img_1786118988126_5ed28aa0",
+      "file_name": "1761046910434_8886.jpg",
+      "rel_path": "groups/private_2332911582/images/1761046910434_8886.jpg",
+      "sha256": "d61e6daefc97b83dbab18560a0f6581993460f104da1167d257f013bc927ed3a",
+      "dhash": "1370686b27475f9e",
+      "width": 404,
+      "height": 571,
+      "ref_count": 1,
+      "created_at": 1761046910.979476
+    }
+  ]
+}

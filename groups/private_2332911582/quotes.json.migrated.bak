@@ -1,0 +1,23 @@
+{
+  "schema_version": 3,
+  "session_key": "private_2332911582",
+  "quotes": [
+    {
+      "id": "1761046910979_7933",
+      "qq": "2332911582",
+      "name": "Taropoi",
+      "text": "[图片]",
+      "created_by": "2332911582",
+      "created_at": 1761046910.979476,
+      "group": "private_2332911582",
+      "kind": "standard",
+      "image_ids": [
+        "img_1786118988126_5ed28aa0"
+      ],
+      "media_ids": [],
+      "segments": [],
+      "forward_nodes": [],
+      "content_fingerprint": ""
+    }
+  ]
+}
